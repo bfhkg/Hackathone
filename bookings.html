@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahulat</title>
+    <!-- Full Bootstrap 5 CSS Path -->
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <!-- Full Animate.css Path -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <!-- Your Local CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+        <div class="container">
+            <a class="navbar-brand text-primary" href="index.html">Sahulat.</a>
+            <div class="collapse navbar-collapse show" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="providers.html">Providers</a></li>
+                    <li class="nav-item"><a class="btn btn-primary ms-lg-3 px-4" href="bookings.html">Book Now</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card border-0 shadow-sm p-4 p-md-5 animate__animated animate__fadeInUp">
+                    <h2 class="fw-bold mb-2">Schedule Your Booking</h2>
+                    <p class="text-muted mb-4">Fill out your customer request details below to confirm your appointment.</p>
+
+                    <form action="#" method="POST">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Full Name</label>
+                                <input type="text" class="form-control" placeholder="e.g. Ayesha Tariq" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Phone Number</label>
+                                <input type="tel" class="form-control" placeholder="e.g. 0300-1234567" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Select Service</label>
+                                <select class="form-select" required>
+                                    <option value="" selected disabled>Choose a service...</option>
+                                    <option value="cleaning">Deep Home Cleaning (PKR 2,500)</option>
+                                    <option value="ac">AC Repair & Servicing (PKR 1,800)</option>
+                                    <option value="electrical">Electrical & Plumbing (PKR 1,200)</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Preferred Date</label>
+                                <input type="date" class="form-control" required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-semibold">Service Address</label>
+                                <input type="text" class="form-control" placeholder="House/Flat No., Street, Area, City" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Payment Method</label>
+                                <select class="form-select" required>
+                                    <option value="cod">Cash on Delivery</option>
+                                    <option value="card">Credit / Debit Card</option>
+                                    <option value="wallet">JazzCash / EasyPaisa</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Preferred Provider (Optional)</label>
+                                <select class="form-select">
+                                    <option value="any">Assign Best Available</option>
+                                    <option value="ahmed">Ahmed Khan</option>
+                                    <option value="sara">Sara Fatima</option>
+                                    <option value="usman">Usman Raza</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-semibold">Additional Notes</label>
+                                <textarea class="form-control" rows="3" placeholder="Describe any specific requirements..."></textarea>
+                            </div>
+                            <div class="col-12 mt-4">
+                                <button type="submit" class="btn btn-primary btn-lg w-100 fw-bold">Confirm Booking</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center">
+        <div class="container">
+            <p class="small mb-0">&copy; 2026 Sahulat Platform. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
